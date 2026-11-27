@@ -1,0 +1,471 @@
+/* fonts */
+@font-face{
+    font-family: 'abo';
+    src: url('../../fonts/CHARCOAL.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'abo-bold';
+    src: url('../../fonts/System Charcoal SFNSDisplay-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'nipis';
+    src: url('../../fonts/Garamond Condensed Light Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+header {
+    width: 100%;
+    height: 22px;
+    background-color: #dddddd;
+    box-sizing: border-box;
+    display: flex;
+    border-bottom: 2px solid #353535;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    align-items: center;
+    justify-content: left;
+    overflow: hidden;
+}
+
+header p{
+    font-family: 'abo-bold', sans-serif;
+    font-size: 14px;
+    padding: 0;
+    margin-left: auto;
+}
+
+.sagwa a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-family: 'abo-bold', sans-serif;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0
+}
+.sagwa a:hover{
+    font-family: 'abo-bold', sans-serif;
+    color: #8c877d;
+}
+
+nav {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+nav img{
+    object-fit: cover;
+}
+
+.splitter{
+    height: 15px;
+    width: 7px;
+}
+
+.finder{
+    height: 15px;
+    width: 15px;
+}
+
+.start{
+    width: 25px;
+    height: 30px;
+}
+
+body{
+    background-image: url("../../asset/images/backgrounds/tetos.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.start {
+    cursor: pointer;
+}
+
+.startmenu {
+    display: none;
+    position: absolute;
+    top: 22px;
+    left: 0;
+    width: 180px;
+    padding: 3px 0 3px 0;
+    background-color: #dddddd;
+    border: 2px solid #353535;
+    box-sizing: border-box;
+    font-family: 'abo', sans-serif;
+    font-size: 13px;
+}
+
+#startToggle:checked ~ .startmenu {
+    display: block;
+}
+
+.startmenu a {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 3px;
+    color: #000;
+    text-decoration: none;
+}
+
+.startmenu a:hover {
+    background-color: #333399;
+    color: #fff;
+}
+
+.startmenu .about {
+    font-family: 'abo-bold', sans-serif;
+}
+
+.startmenu img {
+    width: 16px;
+    height: 16px;
+}
+
+.startmenu hr {
+    border: none;
+    border-top: 1px solid #8c877d;
+    margin: 3px 0;
+}
+
+
+
+.window {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+}
+
+.box1 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 2px solid #000;
+    padding: 0 6px 6px;
+    gap: 6px;
+    font-family: 'abo-bold', sans-serif;
+    color: #000;
+}
+
+.titlebar {
+    position: relative;
+    height: 22px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: 4px 34px;
+}
+
+.titlebar span {
+    background-color: #dddddd;
+    padding: 0 10px 0 10px;
+    font-size: 14px;
+}
+
+.close {
+    border-radius: 30%;
+    position: absolute;
+    right: 4px;
+    width: 14px;
+    height: 14px;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 1px solid #000;
+}
+
+.close:hover {
+    background-color: #c22424;
+}
+
+.box2 {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #dddddd;
+    border: 2px solid #000;
+    padding: 4px;
+    font-family: 'abo', sans-serif;
+    display: flex;
+}
+
+.pseudoweb {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #dddddd;
+}
+
+.pseudoweb p {
+    margin: 0;
+}
+
+.pseudoheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border: 1px solid #555;
+}
+
+.pseudoheader p{
+    font-family: 'abo-bold', sans-serif;
+}
+
+.pseudoheader img {
+    width: auto;
+    height: 250px;
+}
+
+.pseudofooter {
+    flex: 1;
+    background-color: #ebb1b1;
+    border: 1px solid #555;
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+}
+
+.pseudobody {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #555;
+    border-width: 1px 1px 1px 1px;
+    margin: 4px 0px 0px 0px;
+    padding: 14px 14px 14px 14px;
+    font-size: 12px;
+    color: #000;
+}
+
+.files {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 16px 16px;
+}
+
+.fileitem {
+    width: 90px;
+    padding: 6px 4px 6px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px 4px;
+    text-decoration: none;
+    color: #000;
+    font-family: 'abo', sans-serif;
+    font-size: 12px;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 1px 1px 1px 1px;
+}
+
+.fileitem:hover {
+    background-color: darkred;
+    color: #ffffff;
+    border-style: solid;
+    border-color: #000;
+    border-width: 1px 1px 1px 1px;
+}
+
+.fileitem img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+
+.fileitem span {
+    word-break: break-word;
+}
+
+.box2 {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #000;
+    border-width: 2px 2px 2px 2px;
+    padding: 0px 0px 0px 0px;
+    font-family: 'abo', sans-serif;
+    display: flex;
+}
+
+.pseudoweb {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    color: #000;
+}
+
+.galbar {
+    height: 24px;
+    flex-shrink: 0;
+    background-color: #cccccc;
+    border-bottom-style: solid;
+    border-bottom-color: #000;
+    border-bottom-width: 1px;
+    padding: 0px 10px 0px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.galbar b {
+    font-family: 'abo-bold', sans-serif;
+}
+
+.galbar a {
+    color: #333399;
+    font-family: 'abo-bold', sans-serif;
+    text-decoration: none;
+}
+
+.galbar a:hover {
+    text-decoration: underline;
+}
+
+.galbar img{
+    width: 15px;
+    height: auto;
+}
+.galnav {
+    flex-shrink: 0;
+    background-color: #dddddd;
+    border-bottom-style: solid;
+    border-bottom-color: #555;
+    border-bottom-width: 1px;
+    padding: 6px 10px 6px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 6px;
+}
+
+.galnav a {
+    padding: 3px 8px 3px 8px;
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #000;
+    border-width: 1px 1px 1px 1px;
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.galnav a:hover {
+    background-color: darkred;
+    color: #ffffff;
+}
+
+.galview {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 16px 20px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 20px;
+    background-color: #f4f4f4;
+}
+
+.galitem {
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #000;
+    border-width: 2px 2px 2px 2px;
+    padding: 12px 12px 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px 8px;
+}
+
+.galhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #dddddd;
+    border-style: solid;
+    border-color: #555;
+    border-width: 1px 1px 1px 1px;
+    padding: 4px 8px 4px 8px;
+    font-size: 13px;
+}
+
+.galhead b {
+    font-family: 'abo-bold', sans-serif;
+}
+
+.galhead span {
+    font-size: 11px;
+    color: #555;
+}
+
+.galitem img, .galitem video {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background-color: #000000;
+    border-style: solid;
+    border-color: #000;
+    border-width: 1px 1px 1px 1px;
+}
+
+.galitem p {
+    margin: 0px 0px 0px 0px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.renebaterboniathestar {
+    font-size: 32px;
+    cursor: pointer;
+    color: gold;
+    }
+.renebaterboniathestar::before {
+    content: "☆";
+    }
+.renebaterboniathestar:hover::before {
+    content: "★";
+  }
+
+
+@media (max-width: 950px) {
+
+    nav ul {
+        font-size: 70%;
+    }
+
+    main {
+        font-size: 70%;
+    }
+}

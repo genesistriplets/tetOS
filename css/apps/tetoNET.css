@@ -1,0 +1,348 @@
+/* fonts */
+@font-face{
+    font-family: 'abo';
+    src: url('../../fonts/CHARCOAL.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'abo-bold';
+    src: url('../../fonts/System Charcoal SFNSDisplay-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'nipis';
+    src: url('../../fonts/Garamond Condensed Light Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+header {
+    width: 100%;
+    height: 22px;
+    background-color: #dddddd;
+    box-sizing: border-box;
+    display: flex;
+    border-bottom: 2px solid #353535;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    align-items: center;
+    justify-content: left;
+    overflow: hidden;
+}
+
+
+header p{
+    font-family: 'abo-bold', sans-serif;
+    font-size: 14px;
+    padding: 0;
+    margin-left: auto;
+}
+
+.sagwa a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-family: 'abo-bold', sans-serif;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0
+}
+.sagwa a:hover{
+    font-family: 'abo-bold', sans-serif;
+    color: #8c877d;
+}
+
+nav {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+nav img{
+    object-fit: cover;
+}
+
+.splitter{
+    height: 15px;
+    width: 7px;
+}
+
+.finder{
+    height: 15px;
+    width: 15px;
+}
+
+.start{
+    width: 25px;
+    height: 30px;
+}
+
+body{
+    background-image: url("../../asset/images/backgrounds/tetos.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.start {
+    cursor: pointer;
+}
+
+.startmenu {
+    display: none;
+    position: absolute;
+    top: 22px;
+    left: 0;
+    width: 180px;
+    padding: 3px 0 3px 0;
+    background-color: #dddddd;
+    border: 2px solid #353535;
+    box-sizing: border-box;
+    font-family: 'abo', sans-serif;
+    font-size: 13px;
+}
+
+#startToggle:checked ~ .startmenu {
+    display: block;
+}
+
+.startmenu a {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 3px;
+    color: #000;
+    text-decoration: none;
+}
+
+.startmenu a:hover {
+    background-color: #333399;
+    color: #fff;
+}
+
+.startmenu .about {
+    font-family: 'abo-bold', sans-serif;
+}
+
+.startmenu img {
+    width: 16px;
+    height: 16px;
+}
+
+.startmenu hr {
+    border: none;
+    border-top: 1px solid #8c877d;
+    margin: 3px 0;
+}
+
+
+
+.window {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+}
+
+.box1 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 2px solid #000;
+    padding: 0 6px 6px;
+    gap: 6px;
+    font-family: 'abo-bold', sans-serif;
+    color: #000;
+}
+
+.titlebar {
+    position: relative;
+    height: 22px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: 4px 34px;
+}
+
+.titlebar span {
+    background-color: #dddddd;
+    padding: 0 10px 0 10px;
+    font-size: 14px;
+}
+
+.close {
+    border-radius: 30%;
+    position: absolute;
+    right: 4px;
+    width: 14px;
+    height: 14px;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 1px solid #000;
+}
+
+.close:hover {
+    background-color: #c22424;
+}
+
+.box2 {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    box-sizing: border-box;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../../asset/images/tetoNET/Background.jpeg);
+    border: 2px solid #000;
+    padding: 10px;
+    font-family: 'nipis', sans-serif;
+}
+
+.psuedosearch{
+    width: auto;
+    height: 18px;
+    border:2px #000 solid;
+    background: #fff;
+    display: flex;
+    font-family: 'abo', sans-serif;
+    justify-content: left;
+    align-items: center;
+}
+
+.balik{
+    display: flex;
+    align-items: center;
+    padding: 0 4px;
+    margin-right: 6px;
+    border-right: 2px solid #000;
+}
+
+.balik img {
+    width: 19px;
+    height: 19px;
+}
+
+.psuedosearch p {
+    margin: 0;
+}
+
+/* Psuedoweb for very cool fake websites - pain in the ahh */
+.yahoo {
+    width: 750px;
+    display: block;
+    justify-content: center;
+}
+.yahoo img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.yahoo h2{
+    display: flex;
+    color: red;
+    text-shadow: #000 2px 2px 4px;
+    text-align: center;
+}
+
+.pseudoweb {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.pseudoheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 10px #000 solid;
+    background-color: none;
+    color: wheat;
+}
+
+.pseudobody {
+    flex: 1;
+    padding: 12px;
+}
+
+.pseudobody p{
+    color: red;
+    text-shadow: #000 2px 2px 4px;
+    font-size: 50px;
+}
+
+.pseudobody li{
+    color: rgb(89, 106, 219);
+    text-shadow: #000 2px 2px 4px;
+    font-size: 30px;
+    margin-left: 40px;
+}
+
+.pseudobody a{
+    color: rgb(89, 106, 219);
+    text-shadow: #000 2px 2px 4px;
+    font-size: 40px;
+    margin-left:20px;
+}
+
+.pseudofooter {
+    padding: 8px 12px;
+    background-color: rgb(230, 139, 139);
+    border: 5px solid #b85f5f;
+    text-align: center;
+    font-size: 20px;
+}
+
+.pseudocolumns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+
+
+
+@media (max-width: 750px) {
+
+    nav ul {
+        font-size: 70%;
+    }
+
+    .yahoo{
+        width: 500px;
+    }
+
+    .yahoo h2{
+        font-size: 20px;
+    }
+
+    .pseudobody p{
+        font-size: 200%;
+    }
+
+    .pseudobody li{
+        font-size: 200%;
+    }
+
+    .pseudobody a{
+        font-size: 90%;
+    }
+    main {
+        font-size: 70%;
+    }
+}
+
+
+

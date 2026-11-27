@@ -1,0 +1,594 @@
+/* fonts */
+@font-face{
+    font-family: 'abo';
+    src: url('../../fonts/CHARCOAL.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'abo-bold';
+    src: url('../../fonts/System Charcoal SFNSDisplay-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'nipis';
+    src: url('../../fonts/Garamond Condensed Light Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+header {
+    width: 100%;
+    height: 22px;
+    background-color: #dddddd;
+    box-sizing: border-box;
+    display: flex;
+    border-bottom: 2px solid #353535;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    align-items: center;
+    justify-content: left;
+    overflow: hidden;
+}
+
+
+header p{
+    font-family: 'abo-bold', sans-serif;
+    font-size: 14px;
+    padding: 0;
+    margin-left: auto;
+}
+
+.sagwa a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-family: 'abo-bold', sans-serif;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0
+}
+.sagwa a:hover{
+    font-family: 'abo-bold', sans-serif;
+    color: #8c877d;
+}
+
+nav {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+nav img{
+    object-fit: cover;
+}
+
+.splitter{
+    height: 15px;
+    width: 7px;
+}
+
+.finder{
+    height: 15px;
+    width: 15px;
+}
+
+.start{
+    width: 25px;
+    height: 30px;
+}
+
+body{
+    background-image: url("../../asset/images/backgrounds/tetos.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.start {
+    cursor: pointer;
+}
+
+.startmenu {
+    display: none;
+    position: absolute;
+    top: 22px;
+    left: 0;
+    width: 180px;
+    padding: 3px 0 3px 0;
+    background-color: #dddddd;
+    border: 2px solid #353535;
+    box-sizing: border-box;
+    font-family: 'abo', sans-serif;
+    font-size: 13px;
+}
+
+#startToggle:checked ~ .startmenu {
+    display: block;
+}
+
+.startmenu a {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 3px;
+    color: #000;
+    text-decoration: none;
+}
+
+.startmenu a:hover {
+    background-color: #333399;
+    color: #fff;
+}
+
+.startmenu .about {
+    font-family: 'abo-bold', sans-serif;
+}
+
+.startmenu img {
+    width: 16px;
+    height: 16px;
+}
+
+.startmenu hr {
+    border: none;
+    border-top: 1px solid #8c877d;
+    margin: 3px 0;
+}
+
+
+
+.window {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+}
+
+.box1 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 2px solid #000;
+    padding: 0 6px 6px;
+    gap: 6px;
+    font-family: 'abo-bold', sans-serif;
+    color: #000;
+}
+
+.titlebar {
+    position: relative;
+    height: 22px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: 4px 34px;
+}
+
+.titlebar span {
+    background-color: #dddddd;
+    padding: 0 10px 0 10px;
+    font-size: 14px;
+}
+
+.close {
+    border-radius: 30%;
+    position: absolute;
+    right: 4px;
+    width: 14px;
+    height: 14px;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 1px solid #000;
+}
+
+.close:hover {
+    background-color: #c22424;
+}
+
+.box2 {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border: 2px solid #000;
+    padding: 0px 0px 0px 0px;
+    font-family: 'nipis', sans-serif;
+    display: flex;
+}
+
+.psuedosearch{
+    width: auto;
+    height: 18px;
+    border:2px #000 solid;
+    background: #fff;
+    display: flex;
+    font-family: 'abo', sans-serif;
+    justify-content: left;
+    align-items: center;
+}
+
+.balik{
+    display: flex;
+    align-items: center;
+    padding: 0 4px;
+    margin-right: 6px;
+    border-right: 2px solid #000;
+}
+
+.balik img {
+    width: 19px;
+    height: 19px;
+}
+
+.psuedosearch p {
+    margin: 0;
+}
+
+.pseudoweb {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.pseudoweb {
+    width: 100%;
+    min-height: 100%;
+    box-sizing: border-box;
+    margin: 0px 0px 0px 0px;
+    background-color: #ffffff;
+    padding: 16px 20px 16px 20px;
+    color: black;
+    font-family: 'abo', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 12px 12px;
+}
+
+.psuedoheader {
+    font-family: 'abo-bold', sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+
+.tawosearch {
+    display: flex;
+    gap: 6px 6px;
+}
+
+.tawosearch input {
+    flex: 1;
+    padding: 6px 10px 6px 10px;
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 2px 2px 2px 2px;
+    font-family: 'abo', sans-serif;
+    font-size: 13px;
+    color: #5d0202;
+}
+
+.tawosearch button {
+    padding: 6px 14px 6px 14px;
+    background-color: #d3385c;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 2px 2px 2px 2px;
+    color: #ffffff;
+    font-family: 'abo-bold', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.tawosearch button:hover {
+    background-color: #5d0202;
+}
+
+.tawogrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 12px;
+}
+
+.tawocard {
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 2px 2px 2px 2px;
+    padding: 12px 12px 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px 10px;
+}
+
+.tawotop {
+    display: flex;
+    align-items: center;
+    gap: 12px 12px;
+}
+
+.tawotop img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    background-color: #ebb1b1;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 2px 2px 2px 2px;
+    flex-shrink: 0;
+}
+
+.tawoinfo {
+    display: flex;
+    flex-direction: column;
+    gap: 2px 2px;
+}
+
+.tawoinfo b {
+    font-family: 'abo-bold', sans-serif;
+    font-size: 15px;
+    color: #5d0202;
+}
+
+.tawoinfo span {
+    font-size: 12px;
+    color: #d3385c;
+}
+
+.tawoinfo p {
+    margin: 2px 0px 0px 0px;
+    font-size: 11px;
+    color: #555;
+}
+
+.tawobtns {
+    display: flex;
+    flex-direction: column;
+    gap: 6px 6px;
+}
+
+.tawobtns button {
+    width: 100%;
+    padding: 5px 8px 5px 8px;
+    background-color: #ebb1b1;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 1px 1px 1px 1px;
+    color: #5d0202;
+    font-family: 'abo-bold', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.tawobtns button:hover {
+    background-color: #d3385c;
+    color: #ffffff;
+}
+
+.tawobtns a {
+    display: block;
+    text-align: center;
+    padding: 4px 8px 4px 8px;
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 1px 1px 1px 1px;
+    color: #5d0202;
+    text-decoration: none;
+    font-family: 'abo-bold', sans-serif;
+    font-size: 12px;
+}
+
+.tawobtns a:hover {
+    background-color: #5d0202;
+    color: #ffffff;
+}
+
+.ownerbody {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    background-color: #dddddd;
+    font-family: 'abo-bold', sans-serif;
+}
+
+.ownerside {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #cccccc;
+    border-right: 1px solid #555;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.ownerside img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border: 2px solid #000;
+    background-color: #ffffff;
+}
+
+.ownerside h2 {
+    margin: 4px 0 0 0;
+    font-family: 'abo-bold', sans-serif;
+    font-size: 16px;
+}
+
+.ownerside p {
+    font-size: 12px;
+    color: #353535;
+}
+
+.ownerlinks {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.ownerlinks a {
+    display: block;
+    padding: 4px 8px;
+    background-color: #dddddd;
+    border: 1px solid #000;
+    color: #000;
+    text-decoration: none;
+    font-family: 'abo-bold', sans-serif;
+    font-size: 12px;
+}
+
+.ownerlinks a:hover {
+    background-color: #5d0202;
+    color: #ffffff;
+}
+
+.ownermain {
+    flex: 1;
+    min-width: 0;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ownersection {
+    padding: 6px 4px 10px 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.ownersection b {
+    font-family: 'abo-bold', sans-serif;
+}
+
+.babaw {
+    height: 20px;
+    line-height: 20px;
+    padding: 0 6px 0 6px;
+    background-color: #cccccc;
+    border-bottom: 1px solid #555;
+    font-size: 12px;
+    font-family: 'abo-bold', sans-serif;
+}
+
+.ownergallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px 8px;
+    padding: 6px 4px 10px 4px;
+}
+
+.ownergallery a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px 4px;
+    padding: 6px 6px 6px 6px;
+    background-color: #ffffff;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 1px 1px 1px 1px;
+    color: #5d0202;
+    text-decoration: none;
+    font-family: 'abo-bold', sans-serif;
+    font-size: 11px;
+}
+
+.ownergallery a:hover {
+    background-color: #ebb1b1;
+}
+
+.ownergallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-style: solid;
+    border-color: #5d0202;
+    border-width: 1px 1px 1px 1px;
+}
+
+@media (max-width: 750px) {
+
+    nav ul {
+        font-size: 70%;
+    }
+
+    .yahoo{
+        width: 500px;
+    }
+
+    .yahoo h2{
+        font-size: 20px;
+    }
+
+    .pseudobody p{
+        font-size: 200%;
+    }
+
+    .pseudobody li{
+        font-size: 200%;
+    }
+
+    .pseudobody a{
+        font-size: 90%;
+    }
+    main {
+        font-size: 70%;
+    }
+
+    .tawogrid {
+        grid-template-columns: 1fr;
+    }
+
+        .profile{
+        margin-left: 5px;
+    }
+
+    .profile img{
+        width: 30px;
+        height: 30px;
+    }
+
+    .ownerbody {
+        flex-direction: column;
+        overflow-y: auto;
+    }
+
+    .ownerside {
+        width: 100%;
+        box-sizing: border-box;
+        border-right: none;
+        border-bottom: 1px solid #555;
+    }
+
+    .ownergallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+

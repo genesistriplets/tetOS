@@ -1,0 +1,180 @@
+/*turn on animation*/
+.teteteto {
+    opacity: 0;
+    animation: dulom 2.5s ease-in-out forwards;
+}
+
+@keyframes dulom {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
+/* fonts */
+@font-face {
+    font-family: 'abo';
+    src: url('../fonts/CHARCOAL.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'nipis';
+    src: url('../fonts/Garamond Condensed Light Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*header body footer*/
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../asset/images/backgrounds/tetos.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+header {
+    font-family: 'nipis';
+}
+
+footer {
+    font-family: 'nipis';
+}
+
+/* boxes */
+.box1 {
+    width: 400px;
+    min-height: 540px;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #eaeaea;
+    background-image: url(../asset/images/backgrounds/stripe.png);
+    background-size: 4px 34px;
+    border: 2px solid #000;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-family: 'nipis', sans-serif;
+}
+
+.box1 h1 {
+    margin: 0;
+}
+
+.box1 img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.box2 {
+    padding: 5px 25px;
+    width: 260px;
+    height: 240px;
+    background: #fff;
+    border: 3px solid #6666cc;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
+.Textor input[type="text"]{
+    font-family: 'abo', sans-serif;
+    font-size: 20px;
+    width: 300px;
+    height: 50px;
+}
+
+.Textor input{
+    margin: 20px 0px 20px 0px;
+}
+
+.buttons2 a{
+    display: inline-block;
+    background-color: #dddddd;
+    color: #000000;
+    font-size: 20px;
+    text-align: center;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    font-family: 'abo', sans-serif;
+    color: gray;
+    text-decoration: none;
+}
+/* location */
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.profileimg {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.profileimg img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #353f8b;
+}
+
+.imaw {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.dalom {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.dalom img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.dalom p {
+    margin: 0;
+}
+
+
+
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul {
+        margin-top: 10px;
+    }
+
+    main {
+        margin: 15px;
+        padding: 20px;
+    }
+}
